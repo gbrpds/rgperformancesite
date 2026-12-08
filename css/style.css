@@ -1031,3 +1031,17 @@ html.lenis, html.lenis body { height: auto; }
 .cta-bg { transform: scale(calc(1.2 - var(--cp) * 0.2)); transform-origin: 50% 100%; }
 .cta-word { transform: translate3d(calc(-50% + (0.5 - var(--cw)) * 40vw), 0, 0); }
 .services-glow { transform: translate3d(0, calc(var(--sp, 0) * 20vh), 0); }
+
+/* ── Cantos arredondados ───────────────────────────────── */
+:root { --r: 16px; --r-sm: 10px; --r-in: 8px; --r-xs: 6px; }
+.gcard, .doc, .seg, .diff-item, .meta-item, .team-photo, .sc-frame, .rx, .footer,
+.notif, .nav-pills, .sc-switch, .team-stats div { border-radius: var(--r); }
+.btn, .nav-status, .nav-burger, .nav-pill, .sc-product, .rx-f input, .rx-f select,
+.service-arrow, .seg-arrow, .seg-q, .mse-bar, .mse-res, .mock-map, .mock-site,
+.mock-timeline, .team-tag, .qa summary i, .ms-wa, .glass-dark .sc-url { border-radius: var(--r-sm); }
+.doc-paper, .team-frame { border-radius: var(--r-in); }
+.btn-ico, .chip, .service-tags li, .sc-url, .mm-pin--you span, .mock-timeline .tc,
+.notif-app b, .doc-steps li::before, .tl-dot { border-radius: var(--r-xs); }
+.sc-frame, .team-frame, .doc-paper, .gcard, .seg { overflow: hidden; }
+.service::after, .sc-tab.is-active::before { border-radius: 2px; }
+@media (max-width: 640px) { :root { --r: 14px; } }
