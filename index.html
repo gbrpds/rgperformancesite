@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR" translate="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RG Performance · Agência de marketing em Porto Alegre</title>
+  <meta name="description" content="Google Meu Negócio, site, SEO local e Google Ads no ar em 14 dias para negócios de Porto Alegre. Peça o Raio-X grátis do seu Google.">
+  <meta name="theme-color" content="#050706">
+  <meta property="og:title" content="RG Performance · Seu negócio encontrado no Google em 14 dias">
+  <meta property="og:description" content="Mapa, busca e anúncios do Google no ar em 14 dias, com cada contato rastreado até o WhatsApp. Peça o Raio-X grátis.">
+  <meta property="og:image" content="assets/img/rg-hero.webp">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/rg-hero.webp" imagesrcset="assets/img/rg-hero-sm.webp 1200w, assets/img/rg-hero.webp 2000w" imagesizes="100vw">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- ═══════════ PRELOADER ═══════════ -->
+  <div class="loader notranslate" id="loader" aria-hidden="true" translate="no">
+    <div class="loader-glow"></div>
+    <div class="loader-logo">
+      <span class="loader-base">RG PERFORMANCE</span>
+      <span class="loader-fill" id="loaderFill">RG PER<span class="loader-i" data-stem="0.2">F</span>ORMANCE</span>
+    </div>
+    <div class="loader-meta">
+      <span>Marketing estratégico e crescimento</span>
+      <div class="loader-track" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+      <span class="loader-count" id="loaderCount">000</span>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <nav class="nav-pills glass" aria-label="Principal">
+        <a href="#inicio" class="nav-pill is-active" data-nav="inicio">Início</a>
+        <a href="#como-funciona" class="nav-pill" data-nav="como-funciona">Como funciona</a>
+        <a href="#estrutura" class="nav-pill" data-nav="estrutura">Estrutura</a>
+        <a href="#para-quem" class="nav-pill" data-nav="para-quem">Para quem</a>
+        <a href="#sobre" class="nav-pill" data-nav="sobre">Quem faz</a>
+      </nav>
+
+      <a href="#inicio" class="nav-logo" aria-label="RG Performance"><img src="assets/marca/logo-rg.webp" alt="RG Performance" width="640" height="124"></a>
+
+      <div class="nav-right">
+        <span class="nav-status glass"><i class="dot"></i>Raio-X em 24h</span>
+        <a href="#raio-x" class="btn btn-light btn-sm">Raio-X grátis <span class="btn-ico"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+        <button class="nav-burger glass" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#inicio">Início</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#estrutura">Estrutura</a>
+    <a href="#para-quem">Para quem</a>
+    <a href="#sobre">Quem faz</a>
+    <a href="#raio-x">Raio-X grátis</a>
+    <a class="mobile-menu-wa" href="https://wa.me/5551981611090?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RG%20Performance%20(menu%20celular)%20e%20quero%20entender%20como%20voc%C3%AAs%20podem%20ajudar%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">WhatsApp (51) 98161-1090</a>
+  </div>
+
+  <main>
+
+    <!-- ═══════════ 01 · HERO ═══════════ -->
+    <section class="hero" id="inicio">
+      <!-- Fundo: shader WebGL verde (reserva: gradiente em CSS) -->
+      <div class="hero-bg" aria-hidden="true">
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+      </div>
+      <div class="hero-leaks hero-leaks--back" aria-hidden="true">
+        <i class="leak leak-1"></i>
+        <i class="leak leak-2"></i>
+        <i class="leak leak-3"></i>
+      </div>
+      <!-- Rodrigo e Gabriel: camada de profundidade -->
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-media-inner">
+          <div class="hero-person">
+            <img id="heroImg" src="assets/img/rg-hero.webp" srcset="assets/img/rg-hero-sm.webp 1200w, assets/img/rg-hero.webp 2000w" sizes="100vw" alt="">
+            <div class="hero-tint"></div>
+            <div class="hero-wrap"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-leaks hero-leaks--front" aria-hidden="true">
+        <i class="leak leak-streak"></i>
+        <i class="leak-light"></i>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-dim" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-top">
+          <p class="eyebrow h-in" style="--d:.15s">Agência de marketing · Porto Alegre</p>
+          <h1 class="hero-title" data-chars="0.25">Seu negócio<br>encontrado no<br>Google em 14 <em>dias</em></h1>
+          <p class="hero-sub h-in" style="--d:.85s">Mapa, busca e anúncios do Google no ar em 14 dias. E com dados na mesa: onde você está contra cada concorrente, bairro por bairro.</p>
+          <div class="hero-actions h-in" style="--d:1s">
+            <a href="#raio-x" class="btn btn-light">Quero meu Raio-X grátis <span class="btn-ico btn-ico--accent"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+            <a href="#como-funciona" class="btn btn-ghost">Como funciona</a>
+          </div>
+          <ul class="hero-checks h-in" style="--d:1.1s">
+            <li><i class="dot dot--still"></i>Diagnóstico em 24h</li>
+            <li><i class="dot dot--still"></i>Valor fechado</li>
+            <li><i class="dot dot--still"></i>Tudo no seu nome</li>
+          </ul>
+        </div>
+
+        <div class="hero-bottom">
+          <h2 class="hero-mark" data-chars="0.55">RG<br>PERFORMANCE</h2>
+          <p class="hero-note h-in" style="--d:1.15s">Antes de ligar, o cliente pesquisa. A gente garante que ele encontre você, e não o concorrente.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 02 · POR QUE IMPORTA ═══════════ -->
+    <section class="section why" id="porque">
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>advogado trabalhista porto alegre</span><i>·</i>
+          <span>dermatologista moinhos de vento</span><i>·</i>
+          <span>implante dentário zona sul</span><i>·</i>
+          <span>psicóloga perto de mim</span><i>·</i>
+          <span>fisioterapia ortopédica menino deus</span><i>·</i>
+          <span>mecânico hyundai porto alegre</span><i>·</i>
+          <span>limpeza de pele bela vista</span><i>·</i>
+          <span>contador para mei porto alegre</span><i>·</i>
+          <span>veterinário 24h zona norte</span><i>·</i>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head-l">
+            <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>Por que importa</span>
+            <h2 class="section-title" data-words>O cliente já está<br><em>procurando.</em> Quem<br>ele encontra?</h2>
+          </div>
+          <p class="section-lead">Antes de ligar, quase todo mundo pesquisa: busca no Google, olha o mapa, lê avaliações, entra no site e no Instagram. Se você não aparece, ou aparece mal, a decisão vai para o concorrente. Mesmo que o seu serviço seja melhor.</p>
+        </div>
+
+        <div class="why-cards">
+          <article class="gcard" data-reveal>
+            <span class="gcard-label"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg>01 Google Meu Negócio</span>
+            <div class="gcard-visual">
+              <div class="mock-map">
+                <span class="mm-road mm-road--h"></span><span class="mm-road mm-road--v"></span><span class="mm-road mm-road--d"></span>
+                <i class="mm-pin mm-pin--x" style="--x:22%;--y:30%"></i>
+                <i class="mm-pin mm-pin--x" style="--x:74%;--y:22%"></i>
+                <i class="mm-pin mm-pin--x" style="--x:66%;--y:72%"></i>
+                <i class="mm-pin mm-pin--x" style="--x:18%;--y:76%"></i>
+                <b class="mm-pin mm-pin--you" style="--x:48%;--y:48%"><span>Você · 4,9 ★</span></b>
+              </div>
+            </div>
+            <h3 class="gcard-title">O mapa decide</h3>
+            <p class="gcard-text">É o que aparece quando alguém busca "perto de mim". Fotos, horário, avaliações e respostas bem cuidadas decidem se o cliente liga para você ou para o vizinho.</p>
+          </article>
+
+          <article class="gcard" data-reveal>
+            <span class="gcard-label"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10"/></svg>02 Site próprio</span>
+            <div class="gcard-visual">
+              <div class="mock-site">
+                <div class="ms-bar"><i></i><i></i><i></i><span>seunegocio.com.br</span></div>
+                <div class="ms-body">
+                  <span class="ms-l ms-l--t"></span><span class="ms-l"></span><span class="ms-l ms-l--s"></span>
+                  <span class="ms-wa"><svg viewBox="0 0 16 16"><path d="M3 13l1-3a5 5 0 1 1 2 2z"/></svg>Chamar no WhatsApp</span>
+                </div>
+              </div>
+            </div>
+            <h3 class="gcard-title">Onde ele confirma</h3>
+            <p class="gcard-text">Serviços, localização, prova e um botão direto para o WhatsApp. Rápido no celular e no seu nome.</p>
+          </article>
+
+          <article class="gcard" data-reveal>
+            <span class="gcard-label"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3 3 13"/></svg>03 Blog e SEO local</span>
+            <div class="gcard-visual">
+              <div class="mock-search">
+                <div class="mse-bar"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg><span class="mse-type" data-type-text="quanto custa implante dentário"></span><i class="mse-caret"></i></div>
+                <div class="mse-res mse-res--on"><b>seunegocio.com.br › blog</b><span></span><span></span></div>
+                <div class="mse-res"><b></b><span></span></div>
+              </div>
+            </div>
+            <h3 class="gcard-title">Uma porta por dúvida</h3>
+            <p class="gcard-text">Artigos que respondem o que o seu cliente pergunta em Porto Alegre. Cada um é uma entrada gratuita no Google e nas respostas de IA.</p>
+          </article>
+
+          <article class="gcard" data-reveal>
+            <span class="gcard-label"><svg viewBox="0 0 16 16"><path d="M5 3.5v9l7-4.5z"/></svg>04 Vídeo e anúncios</span>
+            <div class="gcard-visual">
+              <div class="mock-timeline">
+                <span class="tc">0:00</span>
+                <span class="bars"></span>
+                <span class="tc">0:30</span>
+              </div>
+            </div>
+            <h3 class="gcard-title">Acelera o orgânico</h3>
+            <p class="gcard-text">Vídeo gravado no seu negócio e anúncio segmentado por bairro. Faz em semanas o que o orgânico leva meses para construir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 03 · COMO FUNCIONA ═══════════ -->
+    <section class="section services" id="como-funciona">
+      <div class="services-glow" aria-hidden="true"></div>
+      <div class="container services-grid">
+        <div class="services-aside" data-reveal>
+          <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>Como funciona</span>
+          <h2 class="section-title" data-words>Do diagnóstico<br>ao telefone<br><em>tocando</em></h2>
+          <p class="section-lead">Você começa sem pagar nada. Se fizer sentido, a gente implanta tudo com prazo e valor fechados. Depois, cuida para os contatos continuarem chegando.</p>
+          <a href="#raio-x" class="btn btn-ghost">Começar pelo Raio-X <span class="btn-ico"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+        </div>
+
+        <ol class="service-list">
+          <li class="service" data-reveal>
+            <span class="service-num">01</span>
+            <div class="service-body">
+              <span class="service-meta">Grátis · em 24h</span>
+              <h3 class="service-name">Raio-X do seu Google</h3>
+              <p class="service-desc">Como o seu negócio aparece hoje no mapa, na busca e no site. Com uma nota e as 3 correções que mais trazem cliente.</p>
+              <ul class="service-tags"><li>Nota da presença</li><li>Concorrentes do bairro</li><li>3 correções urgentes</li><li>Sem compromisso</li></ul>
+            </div>
+            <a href="#raio-x" class="service-arrow" aria-label="Pedir o Raio-X"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service-num">02</span>
+            <div class="service-body">
+              <span class="service-meta">Projeto · 14 dias · a partir de R$ 2.000 em até 2x</span>
+              <h3 class="service-name">Implantação Google Local</h3>
+              <p class="service-desc">Toda a estrutura para ser encontrado: perfil no Google, site, SEO local e campanha de Google Ads. Escopo e valor fechados.</p>
+              <ul class="service-tags"><li>Google Meu Negócio</li><li>Site com WhatsApp</li><li>SEO local + artigos</li><li>Google Ads rastreado</li></ul>
+            </div>
+            <a href="/servicos/implantacao-google-local" class="service-arrow" aria-label="Ver a Implantação"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service-num">03</span>
+            <div class="service-body">
+              <span class="service-meta">Mensal · sob consulta, conforme a verba</span>
+              <h3 class="service-name">Gestão Mensal</h3>
+              <p class="service-desc">Depois do lançamento, o telefone continua tocando: anúncios, conteúdo do mês, vídeos editados e os números ao vivo.</p>
+              <ul class="service-tags"><li>Google Ads e Meta Ads</li><li>2 posts por semana</li><li>Edição de vídeos</li><li>Painel ao vivo</li></ul>
+            </div>
+            <a href="/servicos/gestao-mensal" class="service-arrow" aria-label="Ver a Gestão Mensal"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service-num">04</span>
+            <div class="service-body">
+              <span class="service-meta">Junto, somada ou avulsa · por diária</span>
+              <h3 class="service-name">Captação e edição de vídeo</h3>
+              <p class="service-desc">A equipe vai até o seu negócio, grava com roteiro pronto e entrega tudo editado para anúncio, Instagram e site. Você só separa um horário.</p>
+              <ul class="service-tags"><li>Roteiro</li><li>Gravação no local</li><li>Legendas e cortes</li><li>Arquivos seus</li></ul>
+            </div>
+            <a href="/servicos/captacao-e-edicao-de-video" class="service-arrow" aria-label="Ver captação de vídeo"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═══════════ 04 · CRONOGRAMA ═══════════ -->
+    <section class="section schedule" id="cronograma">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head-l">
+            <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>Cronograma da Implantação</span>
+            <h2 class="section-title" data-words>14 dias, com<br><em>data</em> marcada</h2>
+          </div>
+          <p class="section-lead">Do primeiro encontro ao telefone tocando. O prazo conta a partir do recebimento dos acessos e das fotos.</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="tl-track" aria-hidden="true"><span class="tl-fill"></span></div>
+          <ol class="tl-steps">
+            <li class="tl-step"><i class="tl-dot"></i><span class="tl-day">Dia <b>01</b></span><h3>Visita e acessos</h3><p>Fotos do espaço, serviços e acessos ao Google e ao domínio.</p></li>
+            <li class="tl-step"><i class="tl-dot"></i><span class="tl-day">Dia <b>03</b></span><h3>Perfil no Google</h3><p>Categorias, serviços, fotos e respostas no Google Meu Negócio.</p></li>
+            <li class="tl-step"><i class="tl-dot"></i><span class="tl-day">Dia <b>07</b></span><h3>Site no ar</h3><p>Uma página por serviço, rápido no celular, com WhatsApp.</p></li>
+            <li class="tl-step"><i class="tl-dot"></i><span class="tl-day">Dia <b>10</b></span><h3>Google Ads e rastreamento</h3><p>Campanha por serviço e cada contato medido até o WhatsApp.</p></li>
+            <li class="tl-step"><i class="tl-dot"></i><span class="tl-day">Dia <b>14</b></span><h3>Entrega</h3><p>Tudo no ar, no seu nome, com o mapa de posição de partida.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 05 · ESTRUTURA ═══════════ -->
+    <section class="about structure" id="estrutura" data-window>
+      <div class="about-bg structure-bg" aria-hidden="true"></div>
+      <div class="about-noise" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="about-head" data-reveal>
+          <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>Estrutura</span>
+          <p class="about-statement" data-scrub>Você vê tudo. <strong>Em tempo real, sem pedir relatório.</strong> Duas plataformas próprias: <span>o Tracking RG com os números e o Hub RG com o projeto inteiro.</span></p>
+        </div>
+
+        <div class="showcase" data-reveal>
+          <div class="sc-switch glass" role="tablist">
+            <button class="sc-product is-active" data-product="tracking" role="tab" aria-selected="true">Tracking RG <small>números ao vivo</small></button>
+            <button class="sc-product" data-product="hub" role="tab" aria-selected="false">Hub RG <small>o projeto organizado</small></button>
+          </div>
+
+          <div class="sc-stage">
+            <div class="sc-frame glass-dark">
+              <div class="sc-bar"><i></i><i></i><i></i><span class="sc-url">tracking.rgperformance.co</span></div>
+              <div class="sc-screen">
+                <img class="sc-img is-on" src="assets/produto/tracking-visao-geral.webp" alt="Tracking RG: visão geral" loading="lazy" width="1600" height="1000">
+              </div>
+            </div>
+
+            <div class="sc-side">
+              <div class="sc-tabs" id="scTabs"></div>
+              <p class="sc-caption" id="scCaption"></p>
+              <p class="sc-note">Dados ilustrativos.</p>
+            </div>
+
+            <!-- Notificações no celular -->
+            <div class="sc-notes" aria-hidden="true">
+              <div class="notif glass-dark"><span class="notif-app"><b>RG</b>Tracking RG <small>ontem</small></span><strong>Resumo do mês</strong><p>157 conversões, +26,6% em relação ao mês anterior.</p></div>
+              <div class="notif glass-dark"><span class="notif-app"><b>RG</b>Hub RG <small>agora</small></span><strong>Você tem um vídeo para aprovar!</strong><p>"Revisão antes de viajar" está pronto. Toque para assistir.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-meta">
+          <div class="meta-item" data-reveal><span class="meta-k">Números ao vivo</span><span class="meta-v">Contatos, custo por contato e retorno, comparados com o mês anterior.</span></div>
+          <div class="meta-item" data-reveal><span class="meta-k">Aprovação com um toque</span><span class="meta-v">Vídeos e artes chegam no celular para você aprovar ou pedir ajuste.</span></div>
+          <div class="meta-item" data-reveal><span class="meta-k">Os dados são seus</span><span class="meta-v">Contas de anúncio, Analytics e site no nome do seu negócio. Sempre.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 06 · TUDO DOCUMENTADO ═══════════ -->
+    <section class="section docs" id="documentado">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head-l">
+            <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>Tudo documentado</span>
+            <h2 class="section-title" data-words>Nada fica só<br>na <em>conversa</em></h2>
+          </div>
+          <p class="section-lead">Cada mês tem planejamento aprovado, roteiro para gravar e relatório do que voltou. Você sabe o que vai acontecer antes de acontecer.</p>
+        </div>
+
+        <div class="doc-grid">
+          <article class="doc" data-reveal>
+            <div class="doc-paper">
+              <span class="doc-k">Planejamento · Novembro</span>
+              <ul class="doc-rows">
+                <li><b>Seg 03</b><span>Reels</span><em>Revisão antes de viajar</em></li>
+                <li><b>Qui 06</b><span>Carrossel</span><em>Barulho no freio</em></li>
+                <li><b>Seg 10</b><span>Reels</span><em>Bastidor do alinhamento</em></li>
+              </ul>
+            </div>
+            <h3>Planejamento mensal</h3>
+            <p>O que vai ao ar no mês, dia a dia: 2 posts por semana, formato e tema.</p>
+            <span class="chip">Gestão Mensal</span>
+          </article>
+          <article class="doc" data-reveal>
+            <div class="doc-paper">
+              <span class="doc-k">Roteiro · Cena 1</span>
+              <p class="doc-quote">Abertura no elevador: "Antes de pegar a estrada, olha esses 5 itens."</p>
+              <span class="doc-line"></span><span class="doc-line doc-line--s"></span>
+            </div>
+            <h3>Roteiros de gravação</h3>
+            <p>Cena por cena, com o que falar e o que mostrar. Prontos para gravar no seu negócio.</p>
+            <span class="chip">Captação de vídeo</span>
+          </article>
+          <article class="doc" data-reveal>
+            <div class="doc-paper">
+              <span class="doc-k">Guia passo a passo</span>
+              <ol class="doc-steps"><li>Abra o link do Hub RG</li><li>Toque em "Aguardando você"</li><li>Aprove ou peça ajuste</li></ol>
+            </div>
+            <h3>Guias passo a passo</h3>
+            <p>Liberar acessos, responder avaliações, aprovar conteúdo. Sem precisar ligar para ninguém.</p>
+            <span class="chip">Todos os planos</span>
+          </article>
+          <article class="doc" data-reveal>
+            <div class="doc-paper">
+              <span class="doc-k">Relatório · Outubro</span>
+              <div class="doc-kpis">
+                <div><small>Contatos</small><b data-count="157">157</b></div>
+                <div><small>Custo/contato</small><b>R$ 24</b></div>
+                <div><small>Retorno</small><b>2,9x</b></div>
+              </div>
+            </div>
+            <h3>Relatório do mês</h3>
+            <p>O que foi feito, quanto custou e o que voltou. Em linguagem simples.</p>
+            <span class="chip">Gestão Mensal</span>
+          </article>
+        </div>
+        <p class="docs-note">Documentos de exemplo, com dados ilustrativos.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ 07 · DIFERENCIAL ═══════════ -->
+    <section class="about diff" id="diferencial" data-window>
+      <div class="about-bg diff-bg" aria-hidden="true"></div>
+      <div class="about-noise" aria-hidden="true"></div>
+
+      <div class="container about-inner">
+        <div class="about-head" data-reveal>
+          <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>O nosso diferencial</span>
+          <p class="about-statement" data-scrub><strong>A gente vai até o seu negócio.</strong> Agência que só trabalha por e-mail monta perfil com foto de banco e texto genérico. A RG vai até você, fotografa o espaço, entende o serviço e <span>monta um Google que parece com o seu negócio de verdade.</span></p>
+        </div>
+
+        <ol class="diff-list">
+          <li class="diff-item" data-reveal><span class="diff-n">01</span><h3>Visita no local</h3><p>Fotos reais do espaço e da equipe para o perfil e o site. Nada de banco de imagem.</p></li>
+          <li class="diff-item" data-reveal><span class="diff-n">02</span><h3>Fala direto com quem faz</h3><p>Sem atendimento intermediário: quem planeja e executa é quem conversa com você.</p></li>
+          <li class="diff-item" data-reveal><span class="diff-n">03</span><h3>Tudo no seu nome</h3><p>Domínio, site, perfil e contas de anúncio ficam com o seu negócio.</p></li>
+          <li class="diff-item" data-reveal><span class="diff-n">04</span><h3>Gravação no local</h3><p>A equipe vai até você, grava com roteiro e edita. Junto com outro serviço ou avulso.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═══════════ 08 · PARA QUEM ═══════════ -->
+    <section class="section segments" id="para-quem">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head-l">
+            <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>Para quem</span>
+            <h2 class="section-title" data-words>Para quem o cliente<br><em>procura</em> antes de ligar</h2>
+          </div>
+          <p class="section-lead">Profissionais e negócios de Porto Alegre que dependem de cliente da região. Em cada caso a busca é diferente, e o Raio-X mostra exatamente quais importam para você.</p>
+        </div>
+
+        <div class="seg-grid">
+          <a class="seg" href="#raio-x" data-reveal><span class="seg-idx">01</span><h3>Advogados</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>advogado trabalhista porto alegre</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="/para/clinicas-medicas" data-reveal><span class="seg-idx">02</span><h3>Médicos e clínicas</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>dermatologista moinhos de vento</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="/para/dentistas" data-reveal><span class="seg-idx">03</span><h3>Dentistas</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>implante dentário zona sul</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="#raio-x" data-reveal><span class="seg-idx">04</span><h3>Psicólogos</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>psicóloga perto de mim</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="#raio-x" data-reveal><span class="seg-idx">05</span><h3>Fisioterapeutas</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>fisioterapia ortopédica menino deus</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="/para/oficinas" data-reveal><span class="seg-idx">06</span><h3>Oficinas mecânicas</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>mecânico hyundai porto alegre</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="#raio-x" data-reveal><span class="seg-idx">07</span><h3>Estética</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>limpeza de pele bela vista</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="#raio-x" data-reveal><span class="seg-idx">08</span><h3>Contadores</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>contador para mei porto alegre</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+          <a class="seg" href="#raio-x" data-reveal><span class="seg-idx">09</span><h3>Veterinários e pet</h3><span class="seg-q"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>veterinário 24h zona norte</span><span class="seg-arrow"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+        </div>
+        <p class="seg-note">Advogados, médicos, dentistas, psicólogos e fisioterapeutas têm regras de publicidade do próprio conselho (OAB, CFM, CRO, CRP, CREFITO). A comunicação é feita dentro delas, sem promessa de resultado.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ 09 · QUEM FAZ ═══════════ -->
+    <section class="section team" id="sobre">
+      <div class="team-glow" aria-hidden="true"></div>
+      <div class="container team-grid">
+        <figure class="team-photo" data-reveal>
+          <div class="team-frame">
+            <img src="assets/img/rg-socios.webp" alt="Rodrigo e Gabriel, sócios da RG Performance, em Porto Alegre" loading="lazy" width="900" height="1125">
+            <span class="team-tag glass"><i class="dot"></i>Porto Alegre · RS</span>
+          </div>
+          <figcaption class="team-names">
+            <div><b>Rodrigo</b><span>Estratégia, Google e anúncios</span></div>
+            <div><b>Gabriel</b><span>Captação e edição de vídeo</span></div>
+          </figcaption>
+        </figure>
+
+        <div class="team-copy">
+          <span class="kicker" data-reveal><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>Quem faz</span>
+          <h2 class="section-title" data-words>Quem atende<br>é quem <em>executa</em></h2>
+          <p class="section-lead team-lead" data-reveal>Uma equipe enxuta, de Porto Alegre, que trabalha com dado. A estratégia, o Google e os anúncios ficam com o Rodrigo. A captação e a edição de vídeo, com o Gabriel. Por trás, ferramentas próprias: o mapa de posição do Raio-X, o Tracking RG e o Hub RG.</p>
+          <ul class="team-points">
+            <li data-reveal><span>01</span>Atendimento presencial em Porto Alegre e região</li>
+            <li data-reveal><span>02</span>Decisão baseada em busca real, não em achismo</li>
+            <li data-reveal><span>03</span>Tudo no nome do seu negócio</li>
+          </ul>
+          <div class="team-stats" data-reveal>
+            <div><b>2019</b><span>início no marketing digital</span></div>
+            <div><b>24h</b><span>para o Raio-X</span></div>
+            <div><b>14</b><span>dias para a Implantação</span></div>
+          </div>
+          <a href="/sobre" class="btn btn-ghost" data-reveal>Conhecer a RG <span class="btn-ico"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 10 · FAQ ═══════════ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-aside" data-reveal>
+          <span class="kicker"><svg viewBox="0 0 16 16" class="kicker-ico"><path d="M8 1 15 8 8 15 1 8Z"/></svg>FAQ</span>
+          <h2 class="section-title" data-words>Perguntas<br><em>frequentes</em></h2>
+          <p class="section-lead">Ficou alguma dúvida? Chama no WhatsApp: quem responde é quem executa.</p>
+          <a href="https://wa.me/5551981611090?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RG%20Performance%20(faq)%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" class="btn btn-ghost">Falar no WhatsApp <span class="btn-ico"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></a>
+        </div>
+
+        <div class="faq-list">
+          <details class="qa" data-reveal><summary>O que a RG Performance faz?<i></i></summary><p>A RG Performance é uma agência de Porto Alegre que coloca negócios locais no Google: otimiza o Google Meu Negócio, cria o site, faz o SEO local e gerencia o Google Ads, com cada contato rastreado até o WhatsApp. Também grava vídeos no local e anuncia no Instagram como complemento.</p></details>
+          <details class="qa" data-reveal><summary>O que é o Raio-X do Google?<i></i></summary><p>É um diagnóstico gratuito, entregue em até 24 horas, de como o seu negócio aparece hoje no mapa, na busca e no site, comparado aos concorrentes da região. Ele traz uma nota, as três correções mais urgentes e o valor da Implantação para o seu caso. Não tem compromisso.</p></details>
+          <details class="qa" data-reveal><summary>Quanto tempo leva a Implantação?<i></i></summary><p>14 dias, contados a partir do recebimento dos acessos e das fotos, com cronograma fechado: perfil no Google no dia 3, site no dia 7, Google Ads e rastreamento no dia 10 e entrega no dia 14. Os anúncios começam a rodar assim que a campanha é aprovada pelo Google.</p></details>
+          <details class="qa" data-reveal><summary>Preciso pagar mensalidade?<i></i></summary><p>A Implantação é um projeto com valor fechado. A Gestão Mensal é opcional, mas recomendamos pelo menos 3 meses: é o tempo de a campanha aprender quem vira cliente e de o SEO começar a aparecer. Depois disso, você decide se continua.</p></details>
+          <details class="qa" data-reveal><summary>O site e as contas ficam no meu nome?<i></i></summary><p>Sim. Domínio, hospedagem, perfil no Google e contas de anúncio ficam no nome do seu negócio, com a RG como colaboradora. Se um dia você parar de trabalhar com a gente, tudo continua seu e funcionando.</p></details>
+          <details class="qa" data-reveal><summary>Como instalo o Hub RG no celular?<i></i></summary><p>O Hub funciona como aplicativo, sem baixar nada na loja. Abra hub.rgperformance.co/instalar no celular: a página mostra o passo a passo do seu aparelho e, no Android, instala com um toque. No iPhone, o caminho é Safari, Compartilhar e "Adicionar à Tela de Início". Depois disso, as notificações de aprovação passam a chegar.</p></details>
+          <details class="qa" data-reveal><summary>Em quanto tempo meu negócio aparece no Google?<i></i></summary><p>Depende do canal. Anúncios aparecem no mesmo dia em que a campanha é aprovada. Um perfil no Google Meu Negócio bem otimizado começa a ganhar visibilidade em semanas. Já o SEO do site e do blog é construção de médio prazo e costuma levar alguns meses para gerar volume.</p></details>
+          <details class="qa" data-reveal><summary>Eu preciso gravar os vídeos?<i></i></summary><p>Não. Nós vamos até o seu negócio, gravamos e editamos. Você só precisa separar um horário. Se preferir aparecer pouco, gravamos ambiente, equipe e serviço sendo feito, o que normalmente já funciona muito bem para anúncios.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 11 · RAIO-X (CTA) + RODAPÉ ═══════════ -->
+    <section class="cta" id="raio-x">
+      <div class="cta-bg" aria-hidden="true"></div>
+      <div class="cta-noise" aria-hidden="true"></div>
+      <div class="cta-word" aria-hidden="true">RG PERFORMANCE</div>
+
+      <div class="container cta-inner">
+        <div class="cta-head" data-reveal>
+          <span class="eyebrow">Raio-X grátis · em até 24h</span>
+          <h2 class="cta-title" data-words>Como o seu negócio<br>aparece no <em>Google?</em></h2>
+          <p class="cta-sub">Deixe o nome do negócio e o bairro. Em até 24h você recebe no WhatsApp a nota da sua presença no Google, a comparação com os concorrentes e as correções mais urgentes.</p>
+        </div>
+
+        <form class="rx glass-dark" id="rxForm" data-reveal novalidate>
+          <div class="rx-grid">
+            <label class="rx-f"><span>Seu nome</span><input name="nome" type="text" autocomplete="name" required placeholder="Como podemos te chamar"></label>
+            <label class="rx-f"><span>WhatsApp</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" required placeholder="(51) 9 0000-0000"></label>
+            <label class="rx-f"><span>Seu negócio</span><input name="negocio" type="text" required placeholder="Nome do negócio"></label>
+            <label class="rx-f"><span>Bairro ou cidade</span><input name="bairro" type="text" placeholder="Ex.: Moinhos de Vento"></label>
+            <label class="rx-f rx-f--wide"><span>Segmento</span>
+              <select name="segmento" required>
+                <option value="" selected disabled>Escolha o mais próximo</option>
+                <option>Oficina mecânica / auto center</option>
+                <option>Dentista / clínica odontológica</option>
+                <option>Clínica médica / consultório</option>
+                <option>Estética / beleza</option>
+                <option>Advocacia</option>
+                <option>Psicologia</option>
+                <option>Fisioterapia</option>
+                <option>Veterinária / pet</option>
+                <option>Contabilidade</option>
+                <option>Comércio / loja</option>
+                <option>Restaurante / alimentação</option>
+                <option>Outro serviço local</option>
+              </select>
+            </label>
+            <label class="rx-hp" aria-hidden="true">Não preencha<input name="site" type="text" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="rx-foot">
+            <button type="submit" class="btn btn-light">Quero meu Raio-X grátis <span class="btn-ico btn-ico--accent"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></button>
+            <p class="rx-legal">Sem custo e sem compromisso. Ao enviar, você autoriza a RG Performance a chamar você no WhatsApp sobre o Raio-X, conforme a <a href="/privacidade">Política de Privacidade</a>.</p>
+          </div>
+          <p class="rx-msg" id="rxMsg" role="status" aria-live="polite"></p>
+        </form>
+
+        <footer class="footer glass-dark" data-reveal>
+          <div class="footer-cols">
+            <div class="footer-brand">
+              <a href="#inicio" class="footer-logo"><img src="assets/marca/logo-rg.webp" alt="RG Performance" width="640" height="124" loading="lazy"></a>
+              <p>Agência de marketing de Porto Alegre para negócios locais. Google Meu Negócio, site, SEO local e Google Ads, com cada contato rastreado até o WhatsApp.</p>
+              <span class="nav-status nav-status--flat"><i class="dot"></i>Atendimento presencial em Porto Alegre e região</span>
+            </div>
+            <div class="footer-col">
+              <h4>Serviços</h4>
+              <a href="/raio-x-google">Raio-X do seu Google</a>
+              <a href="/servicos/implantacao-google-local">Implantação Google Local</a>
+              <a href="/servicos/gestao-mensal">Gestão Mensal</a>
+              <a href="/servicos/captacao-e-edicao-de-video">Captação e edição de vídeo</a>
+              <a href="/servicos/trafego-pago">Tráfego pago</a>
+            </div>
+            <div class="footer-col">
+              <h4>Empresa</h4>
+              <a href="/sobre">Sobre a RG</a>
+              <a href="/blog">Blog</a>
+              <a href="/contato">Contato</a>
+              <a href="/privacidade">Política de Privacidade</a>
+            </div>
+            <div class="footer-col">
+              <h4>Contato</h4>
+              <a href="https://wa.me/5551981611090?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RG%20Performance%20(rodap%C3%A9)%20e%20quero%20entender%20como%20voc%C3%AAs%20podem%20ajudar%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">WhatsApp (51) 98161-1090</a>
+              <a href="mailto:contato@rgperformance.co">contato@rgperformance.co</a>
+              <a href="https://instagram.com/rgperformance" target="_blank" rel="noopener">Instagram</a>
+              <span class="footer-place">Porto Alegre · RS</span>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <span>© <span id="year">2026</span> RG Performance · Porto Alegre, RS</span>
+            <a href="#inicio" class="footer-top">Voltar ao topo <svg viewBox="0 0 16 16"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Segurança: se algo falhar, o site abre mesmo assim -->
+  <script>
+    setTimeout(function () {
+      if (document.body.classList.contains('is-ready')) return;
+      document.body.classList.remove('is-loading');
+      document.body.classList.add('is-ready');
+      var l = document.getElementById('loader');
+      if (l) l.hidden = true;
+    }, 12000);
+  </script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/hero-bg.js"></script>
+</body>
+</html>
